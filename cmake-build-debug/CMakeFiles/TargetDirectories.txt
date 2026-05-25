@@ -1,0 +1,6 @@
+C:/CLion/seminar11tasks/cmake-build-debug/CMakeFiles/task1_echo.dir
+C:/CLion/seminar11tasks/cmake-build-debug/CMakeFiles/task2_mux.dir
+C:/CLion/seminar11tasks/cmake-build-debug/CMakeFiles/task3_bank.dir
+C:/CLion/seminar11tasks/cmake-build-debug/CMakeFiles/seminar11tasks.dir
+C:/CLion/seminar11tasks/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/CLion/seminar11tasks/cmake-build-debug/CMakeFiles/rebuild_cache.dir

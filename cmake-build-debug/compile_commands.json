@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/CLion/seminar11tasks/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -IC:/boost_1_87_0 -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\task1_echo.dir\\task1_echo_server.cpp.obj -c C:\\CLion\\seminar11tasks\\task1_echo_server.cpp",
+  "file": "C:/CLion/seminar11tasks/task1_echo_server.cpp",
+  "output": "C:/CLion/seminar11tasks/cmake-build-debug/CMakeFiles/task1_echo.dir/task1_echo_server.cpp.obj"
+},
+{
+  "directory": "C:/CLion/seminar11tasks/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -IC:/boost_1_87_0 -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\task2_mux.dir\\task2_multiplexer.cpp.obj -c C:\\CLion\\seminar11tasks\\task2_multiplexer.cpp",
+  "file": "C:/CLion/seminar11tasks/task2_multiplexer.cpp",
+  "output": "C:/CLion/seminar11tasks/cmake-build-debug/CMakeFiles/task2_mux.dir/task2_multiplexer.cpp.obj"
+},
+{
+  "directory": "C:/CLion/seminar11tasks/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -IC:/boost_1_87_0 -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\task3_bank.dir\\task3_bank_account.cpp.obj -c C:\\CLion\\seminar11tasks\\task3_bank_account.cpp",
+  "file": "C:/CLion/seminar11tasks/task3_bank_account.cpp",
+  "output": "C:/CLion/seminar11tasks/cmake-build-debug/CMakeFiles/task3_bank.dir/task3_bank_account.cpp.obj"
+},
+{
+  "directory": "C:/CLion/seminar11tasks/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -IC:/boost_1_87_0 -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\seminar11tasks.dir\\main.cpp.obj -c C:\\CLion\\seminar11tasks\\main.cpp",
+  "file": "C:/CLion/seminar11tasks/main.cpp",
+  "output": "C:/CLion/seminar11tasks/cmake-build-debug/CMakeFiles/seminar11tasks.dir/main.cpp.obj"
+}
+]
